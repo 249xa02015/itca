@@ -1,0 +1,22 @@
+let fruits =["Mango","Kiwi","Dragon"];
+console.log(fruits);
+console.log(fruits[0]);
+console.log(fruits[1]);
+console.log(fruits[2]);
+fruits.push("Grapes");
+fruits.unshift("Cherry");
+console.log(fruits);
+fruits.pop(fruits[2]);
+console.log(fruits);
+let colors=["white","pink","Brown"];
+// splice means (start,delete,insert new word)
+colors.splice(1,1,"Red");
+console.log(colors);
+let numbers=[1,2,3,4,5,6,7];
+let part=numbers.slice(1,4);
+console.log("after slicing part",part);
+console.log("before slicing part",numbers);
+console.log(numbers.includes(77));
+console.log(numbers.indexOf(7));
+let values =[0,80,6,333];
+console.log(values.lastIndexOf(6));
